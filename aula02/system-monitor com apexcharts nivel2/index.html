@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:">
+  <title>System Monitor</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="node_modules/apexcharts/dist/apexcharts.min.js" defer></script>
+  <script src="graficos.js" defer></script>
+  <script src="renderer.js" defer></script>
+</head>
+<body>
+  <nav class="menu">
+    <h2>System Monitor</h2>
+
+    <a href="./index.html" class="ativo">
+        Monitor
+    </a>
+
+    <a href="./pages/camera.html">
+        Câmera
+    </a>
+  </nav>
+  <main class="dashboard">
+    <header class="cabecalho">
+      <div><p class="eyebrow">SYSTEM / OVERVIEW</p><h1>System Monitor</h1><p class="muted">Recursos do computador em tempo real</p></div>
+      <span id="conexao" class="status" data-estado="aguardando">Conectando</span>
+    </header>
+    <section class="sistema" aria-label="Informações do computador">
+      <div><span>Computador</span><strong id="pc">—</strong></div>
+      <div><span>Processador</span><strong id="cpu">—</strong></div>
+      <div><span>Sistema</span><strong id="so">—</strong></div>
+    </section>
+    <div class="cards">
+      <section class="card ram">
+        <div class="card-top"><span class="numero">01 / MEMORY</span><h2>Memória RAM</h2><p class="muted">Uso da memória física</p></div>
+        <div class="grafico" id="graficoRam" role="img" aria-label="Memória: aguardando dados"></div>
+        <dl><div><dt>Em uso</dt><dd id="ramUsada">—</dd></div><div><dt>Disponível</dt><dd id="ramLivre">—</dd></div><div><dt>Total</dt><dd id="ramTotal">—</dd></div></dl>
+      </section>
+      <section class="card disco">
+        <div class="card-top"><span class="numero">02 / STORAGE</span><h2>Armazenamento</h2><p class="muted" id="unidade">Unidade principal</p></div>
+        <div class="grafico" id="graficoDisco" role="img" aria-label="Disco: aguardando dados"></div>
+        <dl><div><dt>Em uso</dt><dd id="discoUsado">—</dd></div><div><dt>Disponível</dt><dd id="discoLivre">—</dd></div><div><dt>Total</dt><dd id="discoTotal">—</dd></div></dl>
+      </section>
+    </div>
+    <footer><span>Polling IPC · 2 segundos</span><span id="status" role="status">Aguardando primeira leitura</span></footer>
+  </main>
+</body>
+</html>

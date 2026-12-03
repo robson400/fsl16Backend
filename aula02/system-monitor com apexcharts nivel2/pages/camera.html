@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        http-equiv="Content-Security-Policy"
+        content="default-src 'self'; media-src 'self' blob:"
+    >
+
+    <title>Webcam Monitor</title>
+
+    <link rel="stylesheet" href="../style.css">
+
+    <script src="./camera.js" defer></script>
+</head>
+<body>
+
+    <nav class="menu">
+
+        <h2>System Monitor</h2>
+
+        <a href="../index.html">
+            Monitor
+        </a>
+
+        <a href="./camera.html" class="ativo">
+            Câmera
+        </a>
+
+    </nav>
+
+    <main class="dashboard">
+
+        <h1>Webcam Monitor</h1>
+
+        <p>Visualização da câmera do computador.</p>
+
+        <video
+            id="videoCamera"
+            autoplay
+            playsinline
+            muted
+        ></video>
+
+        <div class="controles">
+
+            <button id="botaoLigar">
+                Ligar câmera
+            </button>
+
+            <button id="botaoDesligar">
+                Desligar câmera
+            </button>
+
+        </div>
+
+        <p id="statusCamera"></p>
+
+    </main>
+
+</body>
+</html>

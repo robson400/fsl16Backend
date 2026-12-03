@@ -1,0 +1,15 @@
+{
+  "name": "06-monitor-electron",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^40.0.0"
+  },
+  "main": "main.js",
+  "dependencies": {
+    "apexcharts": "8.9.1"
+  }
+}

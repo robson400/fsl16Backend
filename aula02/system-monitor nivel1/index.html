@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>System Monitor DC</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>System Monitor</h1>
+    <p id="pc"></p>
+    <section>
+        <h2>Mémoria RAM</h2>
+        <p id="ram"></p>
+        <progress id="barraRam" max="100" value="0"></progress>
+    </section>
+    <section>
+        <h2>Armazenamento</h2>
+        <p id="disco"></p>
+        <progress id="barraDisco" max="100" value="0"></progress>
+    </section>
+    <p id="status"></p>
+</body>
+<script src="renderer.js"></script>
+</html>
